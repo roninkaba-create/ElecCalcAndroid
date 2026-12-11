@@ -1,0 +1,5 @@
+kivy
+kivymd
+openpyxl
+fpdf2
+pytest

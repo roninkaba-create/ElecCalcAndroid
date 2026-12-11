@@ -1,0 +1,11 @@
+{
+  "uniformity_min": 0.67,
+  "dead_band_door_m": 0.7,
+  "dead_band_no_door_m": 0.5,
+  "dpei_kw_m2": {
+    "bureau": 0.010,
+    "atelier": 0.008,
+    "commerce": 0.015,
+    "ecole": 0.012
+  }
+}

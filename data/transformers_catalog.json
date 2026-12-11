@@ -1,0 +1,17 @@
+[
+  {"power_kva": 50, "u_cc_percent": 4.0, "rtr_percent": 1.1, "xtr_percent": 3.8},
+  {"power_kva": 100, "u_cc_percent": 4.0, "rtr_percent": 1.1, "xtr_percent": 3.8},
+  {"power_kva": 160, "u_cc_percent": 4.5, "rtr_percent": 1.1, "xtr_percent": 4.3},
+  {"power_kva": 200, "u_cc_percent": 4.5, "rtr_percent": 1.1, "xtr_percent": 4.3},
+  {"power_kva": 250, "u_cc_percent": 4.5, "rtr_percent": 1.1, "xtr_percent": 4.3},
+  {"power_kva": 315, "u_cc_percent": 4.5, "rtr_percent": 1.1, "xtr_percent": 4.3},
+  {"power_kva": 400, "u_cc_percent": 4.5, "rtr_percent": 1.1, "xtr_percent": 4.3},
+  {"power_kva": 500, "u_cc_percent": 4.5, "rtr_percent": 1.1, "xtr_percent": 4.3},
+  {"power_kva": 630, "u_cc_percent": 5.0, "rtr_percent": 1.1, "xtr_percent": 4.9},
+  {"power_kva": 800, "u_cc_percent": 5.0, "rtr_percent": 1.1, "xtr_percent": 4.9},
+  {"power_kva": 1000, "u_cc_percent": 6.0, "rtr_percent": 1.1, "xtr_percent": 5.9},
+  {"power_kva": 1250, "u_cc_percent": 6.0, "rtr_percent": 1.1, "xtr_percent": 5.9},
+  {"power_kva": 1600, "u_cc_percent": 6.0, "rtr_percent": 1.1, "xtr_percent": 5.9},
+  {"power_kva": 2000, "u_cc_percent": 6.0, "rtr_percent": 1.1, "xtr_percent": 5.9},
+  {"power_kva": 2500, "u_cc_percent": 6.0, "rtr_percent": 1.1, "xtr_percent": 5.9}
+]

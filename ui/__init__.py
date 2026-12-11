@@ -1,0 +1,1 @@
+"""ElecCalc KivyMD interface."""
