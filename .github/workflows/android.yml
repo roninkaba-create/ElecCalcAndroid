@@ -43,6 +43,11 @@ jobs:
         run: |
           python -m pip install buildozer setuptools "cython==0.29.34"
 
+      - name: Pin pip used by python-for-android
+        run: |
+          echo "pip==25.3" > "$RUNNER_TEMP/pip-constraints.txt"
+          echo "PIP_CONSTRAINT=$RUNNER_TEMP/pip-constraints.txt" >> "$GITHUB_ENV"
+
       - name: Ignore preview Android Build Tools
         run: |
           python - <<'PY'

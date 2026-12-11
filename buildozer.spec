@@ -5,7 +5,7 @@ package.domain = org.eleccalc
 source.dir = .
 source.include_exts = py,json
 version = 1.0.0
-requirements = python3,kivy,kivymd,openpyxl,fpdf2
+requirements = python3,kivy,kivymd,openpyxl,et_xmlfile,fpdf2,Pillow,fonttools
 p4a.branch = master
 orientation = portrait
 
